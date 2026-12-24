@@ -1,15 +1,16 @@
 {
-	"name": "MyTokenSuite",
-	"description": "Adds custom token commands",
 	"authors": [
 		{
-			"name": "fymabd",
-			"id": "0"
+			"id": "0",
+			"name": "fymabd"
 		}
 	],
+	"description": "Adds /token-get and /token-login commands",
+	"license": "GPL-3.0-or-later",
 	"main": "index.js",
-	"version": "1.0.1",
+	"name": "MyTokenSuite",
 	"vendetta": {
 		"icon": "ic_full_server_gating_24px"
-	}
+	},
+	"version": "1.0.1"
 }
